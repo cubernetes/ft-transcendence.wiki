@@ -1,3 +1,7 @@
+# Context
+
+- https://github.com/cubernetes/ft-transcendence/blob/feature/local-tls/Makefile#L33
+
 # Explanation of the SITES variable:
 
 - $(DEV_SITES) is a space-separated list of sites (i.e. "http://localhost https://whatever http://127.0.0.1")
